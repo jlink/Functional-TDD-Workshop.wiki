@@ -1,0 +1,1 @@
+Property-Based Testing is very common in many functional programming languages. The mother of all tools is Haskell's Quickcheck.
