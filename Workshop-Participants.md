@@ -20,3 +20,11 @@ Code Cop. Working with teams to improve quality and productivity.
 
 - Twitter: @mittie
 - Github: Dierk
+
+## Steven Collins
+
+TDD with Clojure since 2011, full-time since 2015.
+
+### Contact Info
+- Twitter: @lomin
+- Github: https://github.com/lomin
