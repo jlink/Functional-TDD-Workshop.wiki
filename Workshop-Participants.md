@@ -6,3 +6,12 @@ Organizer of the workshop. Long-time proponent and practicioner of TDD. Recreati
 - http://johanneslink.net
 - Twitter: @johanneslink
 - Github: https://github.com/jlink
+
+## Peter Kofler
+
+Code Cop. Working with teams to improve quality and productivity.
+
+### Contact Info
+- http://blog.code-cop.org/
+- Twitter: [@codecopkofler](https://twitter.com/codecopkofler)
+- Github: https://github.com/codecop
