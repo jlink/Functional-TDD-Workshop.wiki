@@ -15,3 +15,8 @@ Code Cop. Working with teams to improve quality and productivity.
 - http://blog.code-cop.org/
 - Twitter: [@codecopkofler](https://twitter.com/codecopkofler)
 - Github: https://github.com/codecop
+
+## Dierk König
+
+- Twitter: @mittie
+- Github: Dierk
