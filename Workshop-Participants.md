@@ -19,7 +19,7 @@ Code Cop. Working with teams to improve quality and productivity.
 ## Dierk König
 
 - Twitter: @mittie
-- Github: Dierk
+- Github: [Dierk](https://github.com/Dierk)
 
 ## Steven Collins
 
