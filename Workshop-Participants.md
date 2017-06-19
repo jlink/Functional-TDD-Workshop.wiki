@@ -33,3 +33,11 @@ TDD with Clojure since 2011, full-time since 2015.
 
 ### Contact Info
 - [@walery](https://twitter.com/walery)
+
+## Robin de Silva Jayasinghe
+
+Doing TDD with Java (OO-style) since quite a while. Now getting in touch with FP in Java 8+..
+
+### Contact info
+- Twitter: @robinjayasinghe
+- Github: https://github.com/rjayasinghe
