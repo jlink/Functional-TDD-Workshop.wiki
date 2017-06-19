@@ -9,7 +9,7 @@ Questions to ask and answer:
 - What's a test double in FP anyway? Is there a place for mocking frameworks in FP?
 
 ## Starting Points
-* [From dependency injection to dependency rejection](https://www.youtube.com/watch?v=cxs7oLGrxQ4&feature=youtu.be) A presentation by Mark Seeman.
+* [From dependency injection to dependency rejection.](https://www.youtube.com/watch?v=cxs7oLGrxQ4&feature=youtu.be) A presentation by Mark Seeman.
 
 ## Activities
 * Try different katas with and without test-doubles.
