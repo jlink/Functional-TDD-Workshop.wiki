@@ -28,3 +28,8 @@ TDD with Clojure since 2011, full-time since 2015.
 ### Contact Info
 - Twitter: @lomin
 - Github: https://github.com/lomin
+
+## Walery Strauch
+
+### Contact Info
+- [@walery](https://twitter.com/walery)
