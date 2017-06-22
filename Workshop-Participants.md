@@ -46,7 +46,7 @@ Doing TDD with Java (OO-style) since quite a while. Now getting in touch with FP
 ## Matthias Merdes
 
 Have been developing and unit/integration/system/load testing OO software for many years (Groovy/Java).
-Interested in FP in the context of Groovy (in general and for Spark development in particular), Java8, Python, and Wolfram Language. Helping out in the JUnit 5 team. 
+Interested in FP in the context of Groovy (in general and for Spark development in particular), Java8, and Python and in the combination of Functional and Symbolic Programming in Wolfram Language. Helping out in the JUnit 5 team. 
 
 ### Contact info
 - Github: https://github.com/mmerdes
