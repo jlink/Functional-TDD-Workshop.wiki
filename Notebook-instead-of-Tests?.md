@@ -1,1 +1,1 @@
-Are notebooks (yupiter style) the better form to capture a spec?
+Are notebooks ([jupyter style](http://jupyter.org/)) the better form to capture a spec?
