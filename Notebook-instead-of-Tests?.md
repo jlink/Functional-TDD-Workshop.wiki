@@ -1,0 +1,1 @@
+Are notebooks (yupiter style) the better form to capture a spec?
