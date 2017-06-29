@@ -21,6 +21,9 @@
   * Keine Mocks
   * Führt dazu, dass "dirty" Code nicht unit-getestet wird - sondern wenn dann mit Integration Tests.
   * Insgesamt: Wenn wir so viel wie möglich U-Testen wollen, dann muss so viel wie möglich pure (echt funktional) sein.
+* PBT reicht nicht, um puren Code zu erzwingen.
+* TDD hilft nicht dabei, zu erkennen wo wir fehlerhafte Zustände nicht repräsentierbar machen könnten.
+* System mit dynamischen Typen ist länger lebensfähig, _obwohl_ es (in Teilen) nicht korrekt funktioniert. Im Umkehrschluss: Wenn System zwingend korrekt sein muss, möchte ich die stärkst mögliche Typisierung; mit dem Preis, dass es vielleicht nicht so lange lebt.
 
 ### Peter
 
