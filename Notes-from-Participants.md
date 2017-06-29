@@ -39,6 +39,19 @@
 
 ### Walery
 
+* Vortrag von John Huges anschauen: https://www.youtube.com/watch?v=zi0rHwfiX1Q
+* Evil Pairing
+* PBT: Das erste mal ein Gefühl dafür bekommen, wie es wirklich funktionieren könnte. Doch nicht so blöd.
+* Wie könnte man Postleitzahlen so modellieren, dass sie immer korrekt sind? Fallen dann alle Tests dafür weg?
+* Zwischenrepräsentationen machen Testen und Komposition von Funktionen leichter.
+* Seiteneffekte kann man als Integrationstests testen. 
+* Erfordert reverse (in Haskell) vollständige Materialisierung der Weak Head Normal Form (WHNF) einer Liste?
+* Hohes Knowledge-Level
+* Scoreboard muss auch ohne State möglich sein in Java
+* Ist Debuggen mit dem Debugger wirklich böse?
+* FP ist WIRKLICH eine andere Perspektive aufs Programmieren.
+* Funktion gibt keinen Wert zurück, sonder IST der Wert.
+
 ### Matthias
 
 * Einfacher Example-Test kann großen Teil der Domäne abdecken und macht dadurch Properties einfacher.
