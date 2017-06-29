@@ -36,7 +36,6 @@
 * Dynamische Sprachen sind mehr erweiterbar. 
 * Sandwich-Style war für mich neu.
 
-
 ### Walery
 
 * Vortrag von John Huges anschauen: https://www.youtube.com/watch?v=zi0rHwfiX1Q
@@ -55,6 +54,12 @@
 ### Matthias
 
 * Einfacher Example-Test kann großen Teil der Domäne abdecken und macht dadurch Properties einfacher.
+* Ablaufplan, Interpreter-Pattern: Leuchtet ein bei linearer Kombination. Bei komplexerer Logik baut man sich aber eine Workflow-Engine.
+* Unendliche Streams erinnern an die Wellen-Funktion der Quantenmechanik.
+* Problem des Logging? Kann laut Sandwich-Muster nur Außen erfolgen.
+* Tolle Kombination von Clojure-Praktiker und Frege-Guru.
+* Clojure-Vorzüge nur bedingt erkennbar.
+* Was könnten die IDEs, wenn sie die Typisierung wirklich nutzen würden?
 
 ### Christoph
 
