@@ -68,3 +68,11 @@
 * Mehrere Möglichkeiten die Seiteneffekte zu beschreiben:
   * Ablaufplan: z.B. Liste von Ausgabestrings, oder Command-Pattern (Zeichnen, etc)
   * Verändertes Zustandsobjekt, jemand anders findet heraus, welche Seiteneffekte notwendig sind.
+  * Noch adere Abstraktionen möglich?
+* Wie kann man lazy evaluation in nicht-lazy Sprachen (z.B. Java) "simulieren":
+  * Streams: Leicht zu programmieren/verstehen, haben aber State
+  * Reactive Streams: Vorteil, dass Observer keinen Zugriff auf dem Stream selbst haben. Observer ist fachlich, Erzeuger mach Konfiguration.
+* Kombination aus Examples und Properties ist sinnvoller Mittelweg
+* Was für mich offen bleibt: 
+  - Wieviele Tests werden durch statische Typisierung wirklich unnötig?
+  - REPL-based, Notebooks, Beweise, Dependent Types, andere Feedback-Mechanismen
