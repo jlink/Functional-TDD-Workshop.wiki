@@ -65,3 +65,6 @@
 
 ### Johannes
 
+* Mehrere Möglichkeiten die Seiteneffekte zu beschreiben:
+  * Ablaufplan: z.B. Liste von Ausgabestrings, oder Command-Pattern (Zeichnen, etc)
+  * Verändertes Zustandsobjekt, jemand anders findet heraus, welche Seiteneffekte notwendig sind.
