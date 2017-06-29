@@ -8,6 +8,10 @@
 
 ### Robin
 
+* PBT von puren Funktionen war die große Lernerkenntnis.
+* Eher Haskell als Clojure vertiefen
+* Typ-getriebene Entwicklung verschafft die Möglichkeit, fokussiert über die Domäne nachzudenken
+
 ### Dierk
 
 ### Peter
