@@ -28,6 +28,15 @@
 
 ### Peter
 
+* Clojure ist cool. Aufm Mac.
+* Mehr Verständnis für PBT als Werkzeug.
+* Nachdenklichkeit: _wieviel_ wird _wo_ getestet?
+* Jqwik als neues Werkzeug. 
+* Mixen von PBTs und Example-Tests ist eine echte Option.
+* Dynamische Sprachen sind mehr erweiterbar. 
+* Sandwich-Style war für mich neu.
+
+
 ### Walery
 
 ### Matthias
