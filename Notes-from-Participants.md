@@ -14,7 +14,13 @@
 
 ### Dierk
 
-* Example-Tests vs. PBTs: Examples neh
+* Example-Tests vs. PBTs: Example sind Repräsentanten der Äquivalenzklasse, Properties sind die Dimensionen der Ä-Klasse
+* Der "Ablaufplan" als Abstraktion macht neue Arten von Effekten testbar.
+* Kombination aus 3 Dingen:
+  * So viel wie möglich Unit-Testen, kombiniert mit
+  * Keine Mocks
+  * Führt dazu, dass "dirty" Code nicht unit-getestet wird - sondern wenn dann mit Integration Tests.
+  * Insgesamt: Wenn wir so viel wie möglich U-Testen wollen, dann muss so viel wie möglich pure (echt funktional) sein.
 
 ### Peter
 
