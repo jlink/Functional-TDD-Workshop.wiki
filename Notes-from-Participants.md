@@ -14,16 +14,18 @@
 
 ### Dierk
 
-* Example-Tests vs. PBTs: Example sind Repräsentanten der Äquivalenzklasse, Properties sind die Dimensionen der Ä-Klasse
-* Der "Ablaufplan" als Abstraktion macht neue Arten von Effekten testbar.
+* Example-Tests vs. PBTs 
+  * Example Tests sind Repräsentanten der Äquivalenzklasse
+  * Properties sind die Dimensionen der Äquivalenzklasse
+* Der "Ablaufplan" als Abstraktion macht Effekt-behafteten code testbar ohne die Effekte auszuführen (keine Mocks nötig). Man kann auf Eigenschaften des Ablaufplans (Grösse, Struktur) testen.
 * Kombination aus 3 Dingen:
   * So viel wie möglich Unit-Testen, kombiniert mit
   * Keine Mocks
   * Führt dazu, dass "dirty" Code nicht unit-getestet wird - sondern wenn dann mit Integration Tests.
-  * Insgesamt: Wenn wir so viel wie möglich U-Testen wollen, dann muss so viel wie möglich pure (echt funktional) sein.
+  * Insgesamt: Wenn wir so viel wie möglich Unit-Testen wollen, dann muss so viel wie möglich pure (echt funktional) sein.
 * PBT reicht nicht, um puren Code zu erzwingen.
 * TDD hilft nicht dabei, zu erkennen wo wir fehlerhafte Zustände nicht repräsentierbar machen könnten.
-* System mit dynamischen Typen ist länger lebensfähig, _obwohl_ es (in Teilen) nicht korrekt funktioniert. Im Umkehrschluss: Wenn System zwingend korrekt sein muss, möchte ich die stärkst mögliche Typisierung; mit dem Preis, dass es vielleicht nicht so lange lebt.
+* System mit dynamischen Typen ist länger lebensfähig, _obwohl_ es (in Teilen) nicht korrekt funktioniert. Im Umkehrschluss: Wenn System zwingend korrekt sein muss, möchte ich die stärkst mögliche Typisierung; zu dem Preis, dass es vielleicht nicht so lange lebt.
 * Leider nicht angesprochen: Warum machen wir TDD? Es war bislang Voraussetzung für inkrementelle Entwicklung. Dieser Aspekte wird in weiten Teilen durch Typen sichergestellt, weil sie Korrektheit beweisen.  
 
 ### Peter
