@@ -70,6 +70,7 @@
 * Mehrere Möglichkeiten die Seiteneffekte zu beschreiben:
   * Ablaufplan: z.B. Liste von Ausgabestrings, oder Command-Pattern (Zeichnen, etc)
   * Verändertes Zustandsobjekt, jemand anders findet heraus, welche Seiteneffekte notwendig sind.
+  * Free Monads see https://deque.blog/2017/07/06/hexagonal-architecture-a-less-declarative-free-monad/
   * Noch adere Abstraktionen möglich?
 * Wie kann man lazy evaluation in nicht-lazy Sprachen (z.B. Java) "simulieren":
   * Streams: Leicht zu programmieren/verstehen, haben aber State
