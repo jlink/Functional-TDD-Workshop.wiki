@@ -10,6 +10,10 @@ Property-Based Testing is very common in many functional programming languages. 
 * How do we design using PBT?
 * What problems are suited to be solved using PBT?
 * How to define/find properties?
+* Lesbarkeit der PBTs
+  - erkenne ich Coverage?
+  - Vertrauen?
+  - Wie schnell erkenne ich den Zweck der Property?
 
 ## Possible Activities
 Explore TDD with PBT with a series of code katas, potentially different languages. Use a the real Quickcheck for its randomness.
