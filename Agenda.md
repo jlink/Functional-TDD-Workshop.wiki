@@ -1,13 +1,3 @@
-## List of Topics
-
-- Property Based Testing (PBT)
-- Lesbarkeit der PBTs
-  - erkenne ich Coverage?
-  - Vertrauen?
-  - Wie schnell erkenne ich den Zweck der Property?
-
-
-
 ### Tuesday (June 27)
 
 When|What|Who
