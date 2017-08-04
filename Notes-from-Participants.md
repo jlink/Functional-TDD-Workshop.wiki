@@ -17,6 +17,7 @@
 * Example-Tests vs. PBTs 
   * Example Tests sind Repräsentanten der Äquivalenzklasse
   * Properties sind die Dimensionen der Äquivalenzklasse
+  * _Nachtrag_: Man könnte mit einem Beispiel-test anfangen und dafür eine funktionale FITYMI Lösung mit konstanten Werten erstellen (-> API design). Dann verallgemeinert man das Beispiel zu einer Property. Das zwingt die Lösung zur Verallgemeinerung. => So löst man das TDD-Problem wie man von n Beispielen zu einer allgemeinen Lösung kommt.
 * Der "Ablaufplan" als Abstraktion macht Effekt-behafteten code testbar ohne die Effekte auszuführen (keine Mocks nötig). Man kann auf Eigenschaften des Ablaufplans (Grösse, Struktur) testen.
 * Kombination aus 3 Dingen:
   * So viel wie möglich Unit-Testen, kombiniert mit
